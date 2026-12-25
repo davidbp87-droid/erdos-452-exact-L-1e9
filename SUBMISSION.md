@@ -16,7 +16,7 @@ attained by 9 maximal runs, first starting at 2,452,751,894 (density
 L(10^7) = 29 and L(10^8) = 39 with forum record start 118,049,630.
 The asymptotic question remains open.
 
-Intended repository: https://github.com/davidbp87-droid/erdos-452-exact-L-1e9 — creation was rate-limited by GitHub on 24 Dec 2026 ("created too many repositories, too quickly"), so at submission time this package is local (publish-452/) pending upload. Contains omega_runs.c, logs,
+Repository: https://github.com/davidbp87-droid/erdos-452-exact-L-1e9. Contains omega_runs.c, logs,
 results.json and an independent Python-stdlib verifier (verify.py)
 factoring every run member, with negative controls; clean-copy PASS.
 
