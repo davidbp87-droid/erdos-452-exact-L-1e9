@@ -62,3 +62,11 @@ Publication consent: yes. It is not peer reviewed. Outcome: finite partial
 result only — not a complete solution and not prize-eligible.
 
 Signed: David Balsa
+
+## Follow-up (2026-12-26)
+
+See FOLLOWUP.md: an independently written parallel verifier
+(`followup_verify452.cpp`) re-runs both full sweeps
+[10^9, 2·10^9] and [2·10^9, 4·10^9] in one command and reproduces
+good counts, L = 15 and all maximal-run starts (log:
+`followup_verification.log`).
